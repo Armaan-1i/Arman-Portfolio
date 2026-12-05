@@ -1,0 +1,87 @@
+/* ==========================================================================
+   Motion Design, Entrance Reveals, Micro-Interactions & Reduced Motion
+   ========================================================================== */
+
+@keyframes heroFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes statusPulse {
+  0% {
+    box-shadow: 0 0 0 0 var(--accent-border);
+  }
+  70% {
+    box-shadow: 0 0 0 7px transparent;
+  }
+  100% {
+    box-shadow: 0 0 0 0 transparent;
+  }
+}
+
+/* Safe Progressive Enhancement: Visible by default if JS fails or is disabled */
+[data-reveal] {
+  opacity: 1;
+  transform: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html.js-enabled [data-reveal] {
+    opacity: 0;
+    transform: translateY(18px);
+    transition:
+      opacity 560ms var(--ease-out),
+      transform 560ms var(--ease-out);
+  }
+
+  html.js-enabled [data-reveal].is-revealed {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  html.js-enabled .hero-stagger {
+    opacity: 0;
+    animation: heroFadeUp 620ms var(--ease-out) forwards;
+    animation-delay: calc(var(--stagger-index, 0) * 85ms);
+  }
+
+  .status-dot {
+    animation: statusPulse 2.4s ease-out infinite;
+  }
+
+  .magnetic-target {
+    will-change: transform;
+    transition: transform 220ms var(--ease-out), background-color 180ms ease, color 180ms ease, border-color 180ms ease;
+  }
+
+  .project-parallax-img {
+    will-change: transform;
+  }
+}
+
+/* Respect Reduced Motion Preferences Strictly */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+
+  html.js-enabled [data-reveal],
+  html.js-enabled .hero-stagger {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}

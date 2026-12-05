@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 56" width="120" height="56" role="img" aria-label="Arman Alam AA Monogram">
+  <rect x="1" y="1" width="118" height="54" rx="10" fill="none" stroke="currentColor" stroke-opacity="0.22" stroke-width="1.5" />
+  <path d="M20 43 L34 13 L40 13 L48 31" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="square" stroke-linejoin="miter" />
+  <line x1="24.5" y1="33" x2="41" y2="33" stroke="currentColor" stroke-width="3.5" stroke-linecap="square" />
+  <path d="M47 43 L61 13 L67 13 L79 43" fill="none" stroke="#B8F34A" stroke-width="4" stroke-linecap="square" stroke-linejoin="miter" />
+  <line x1="53" y1="33" x2="72.5" y2="33" stroke="#B8F34A" stroke-width="3.5" stroke-linecap="square" />
+  <circle cx="96" cy="28" r="4.5" fill="#B8F34A" />
+  <line x1="87" y1="13" x2="87" y2="43" stroke="currentColor" stroke-opacity="0.22" stroke-width="1.5" />
+</svg>

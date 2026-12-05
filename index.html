@@ -1,0 +1,944 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Arman Alam | Computer Science Engineering Student &amp; Developer</title>
+  <meta
+    name="description"
+    content="Explore the portfolio of Arman Alam, a Computer Science Engineering student at Galgotias University passionate about frontend development, software engineering, and problem-solving."
+  />
+  <meta name="author" content="Arman Alam" />
+  <meta name="theme-color" content="#08090B" />
+
+  <!-- Open Graph & Social Sharing Metadata -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Arman Alam | Computer Science Engineering Student &amp; Developer" />
+  <meta
+    property="og:description"
+    content="Portfolio of Arman Alam — Computer Science Engineering student at Galgotias University focused on frontend development, software engineering, and problem-solving."
+  />
+  <meta property="og:image" content="assets/images/og-preview.svg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Arman Alam | Computer Science Engineering Student &amp; Developer" />
+  <meta
+    name="twitter:description"
+    content="Explore curated frontend projects, technical skills, and DSA problem-solving work by Arman Alam."
+  />
+  <meta name="twitter:image" content="assets/images/og-preview.svg" />
+
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg" />
+
+  <!-- Prevent theme flash and enable progressive-enhancement animations -->
+  <script>
+    (function () {
+      document.documentElement.classList.add('js-enabled');
+      try {
+        var saved = localStorage.getItem('aa_portfolio_theme');
+        if (saved === 'light' || saved === 'dark') {
+          document.documentElement.setAttribute('data-theme', saved);
+        }
+      } catch (e) {}
+    })();
+  </script>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Modular Stylesheets -->
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+
+  <!-- Authentic Person Structured Data -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Arman Alam",
+      "jobTitle": "Computer Science Engineering Student",
+      "description": "Computer Science Engineering student at Galgotias University passionate about frontend development, software engineering, and problem-solving.",
+      "email": "mailto:mdarman92075@gmail.com",
+      "affiliation": {
+        "@type": "CollegeOrUniversity",
+        "name": "Galgotias University"
+      },
+      "sameAs": [
+        "https://github.com/Armaan-1i",
+        "https://www.linkedin.com/in/arman-alam-bb4a67381/"
+      ]
+    }
+  </script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <div class="scroll-progress" aria-hidden="true">
+    <div id="scroll-progress-bar" class="scroll-progress-bar"></div>
+  </div>
+
+  <!-- Sticky Navigation Bar -->
+  <header id="site-header" class="site-header">
+    <div class="container nav-inner">
+      <a href="#home" class="brand-link" aria-label="Arman Alam — Return to top">
+        <svg class="brand-monogram" viewBox="0 0 120 56" width="54" height="28" aria-hidden="true">
+          <rect x="1" y="1" width="118" height="54" rx="10" fill="none" stroke="currentColor" stroke-opacity="0.22" stroke-width="1.5" />
+          <path d="M20 43 L34 13 L40 13 L48 31" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="square" />
+          <line x1="24.5" y1="33" x2="41" y2="33" stroke="currentColor" stroke-width="3.5" stroke-linecap="square" />
+          <path d="M47 43 L61 13 L67 13 L79 43" fill="none" stroke="var(--accent)" stroke-width="4" stroke-linecap="square" />
+          <line x1="53" y1="33" x2="72.5" y2="33" stroke="var(--accent)" stroke-width="3.5" stroke-linecap="square" />
+          <circle cx="96" cy="28" r="4.5" fill="var(--accent)" />
+          <line x1="87" y1="13" x2="87" y2="43" stroke="currentColor" stroke-opacity="0.22" stroke-width="1.5" />
+        </svg>
+        <span class="brand-name">Arman Alam</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#home" class="nav-link is-active" aria-current="page">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#education" class="nav-link">Education</a>
+        <a href="#achievements" class="nav-link">Achievements</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#resume" id="nav-resume-btn" class="btn btn--secondary btn--sm nav-resume-btn">Resume</a>
+        <button
+          id="theme-toggle"
+          class="icon-btn"
+          type="button"
+          aria-label="Switch to light theme"
+          aria-pressed="false"
+        >
+          <svg data-icon="moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
+          </svg>
+          <svg data-icon="sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" hidden>
+            <circle cx="12" cy="12" r="4" />
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
+          </svg>
+        </button>
+        <button
+          id="mobile-menu-toggle"
+          class="icon-btn hamburger-btn"
+          type="button"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="mobile-menu"
+        >
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7" />
+            <line x1="4" y1="12" x2="20" y2="12" />
+            <line x1="4" y1="17" x2="20" y2="17" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Accessible Mobile Navigation Drawer -->
+  <div id="mobile-menu" class="mobile-menu" aria-hidden="true">
+    <nav aria-label="Mobile Navigation">
+      <ul class="mobile-nav-list">
+        <li><a href="#home" class="mobile-nav-link">Home <span>00</span></a></li>
+        <li><a href="#about" class="mobile-nav-link">About <span>01</span></a></li>
+        <li><a href="#skills" class="mobile-nav-link">Skills <span>02</span></a></li>
+        <li><a href="#projects" class="mobile-nav-link">Projects <span>03</span></a></li>
+        <li><a href="#education" class="mobile-nav-link">Education <span>05</span></a></li>
+        <li><a href="#achievements" class="mobile-nav-link">Achievements <span>06</span></a></li>
+        <li><a href="#resume" class="mobile-nav-link">Resume <span>07</span></a></li>
+        <li><a href="#contact" class="mobile-nav-link">Contact <span>08</span></a></li>
+      </ul>
+    </nav>
+    <div class="hero-socials">
+      <a href="https://github.com/Armaan-1i" target="_blank" rel="noopener noreferrer" class="hero-social-link">GitHub</a>
+      <a href="https://www.linkedin.com/in/arman-alam-bb4a67381/" target="_blank" rel="noopener noreferrer" class="hero-social-link">LinkedIn</a>
+      <a href="mailto:mdarman92075@gmail.com" class="hero-social-link">mdarman92075@gmail.com</a>
+    </div>
+  </div>
+
+  <main id="main-content">
+    <!-- 00 · Cinematic Hero Section -->
+    <section id="home" class="hero" aria-labelledby="hero-name">
+      <div class="hero-ambient" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="hero-meta-row hero-stagger" style="--stagger-index: 0;">
+            <span class="status-pill">
+              <span class="status-dot" aria-hidden="true"></span>
+              AVAILABLE FOR INTERNSHIPS
+            </span>
+            <span class="hero-role-tag">Computer Science Engineering Student</span>
+          </div>
+
+          <h1 id="hero-name" class="hero-name hero-stagger" style="--stagger-index: 1;">
+            ARMAN ALAM
+          </h1>
+
+          <p class="hero-headline hero-stagger" style="--stagger-index: 2;">
+            Building <span class="accent-word">thoughtful</span> digital experiences through code.
+          </p>
+
+          <p class="hero-description hero-stagger" style="--stagger-index: 3;">
+            I am a Computer Science Engineering student passionate about frontend development,
+            problem-solving, and creating modern, responsive web applications that combine
+            functionality with great design.
+          </p>
+
+          <div class="hero-cta-row hero-stagger" style="--stagger-index: 4;">
+            <a href="#projects" class="btn btn--primary magnetic-target">
+              Explore My Work
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14M13 5l7 7-7 7" />
+              </svg>
+            </a>
+            <a id="hero-resume-btn" href="#resume" class="btn btn--secondary magnetic-target">
+              Download Resume
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3" />
+              </svg>
+            </a>
+          </div>
+
+          <div class="hero-social-row hero-stagger" style="--stagger-index: 5;">
+            <div class="hero-socials">
+              <a
+                href="https://github.com/Armaan-1i"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="hero-social-link"
+              >
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4" />
+                  <path d="M9 18c-4.51 2-5-2-7-2" />
+                </svg>
+                GitHub
+              </a>
+              <a
+                href="https://www.linkedin.com/in/arman-alam-bb4a67381/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="hero-social-link"
+              >
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+                  <rect width="4" height="12" x="2" y="9" />
+                  <circle cx="4" cy="4" r="2" />
+                </svg>
+                LinkedIn
+              </a>
+              <a href="mailto:mdarman92075@gmail.com" class="hero-social-link">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect width="20" height="16" x="2" y="4" rx="2" />
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                </svg>
+                mdarman92075@gmail.com
+              </a>
+            </div>
+
+            <a href="#about" class="scroll-cue">
+              Scroll to explore
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 5v14M19 12l-7 7-7-7" />
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Original Architectural Swiss Grid + AA Monogram Visual -->
+        <aside class="hero-visual hero-stagger" style="--stagger-index: 3;" aria-label="AA architectural monogram showcase">
+          <div class="hero-frame">
+            <div class="hero-frame-bar">
+              <span>IDENTITY // AA-03</span>
+              <span>INDIA · GALGOTIAS UNIVERSITY</span>
+            </div>
+            <div class="hero-monogram-stage">
+              <svg
+                class="hero-monogram-svg"
+                viewBox="0 0 420 340"
+                role="img"
+                aria-label="Original geometric AA monogram over technical grid"
+              >
+                <defs>
+                  <pattern id="hero-blueprint-grid" width="35" height="35" patternUnits="userSpaceOnUse">
+                    <path d="M 35 0 L 0 0 0 35" fill="none" stroke="currentColor" stroke-opacity="0.08" stroke-width="1" />
+                  </pattern>
+                </defs>
+                <rect width="420" height="340" fill="url(#hero-blueprint-grid)" />
+                <circle cx="210" cy="170" r="118" fill="none" stroke="currentColor" stroke-opacity="0.16" stroke-width="1" stroke-dasharray="4 6" />
+                <circle cx="210" cy="170" r="146" fill="none" stroke="var(--accent)" stroke-opacity="0.22" stroke-width="1" />
+                <line x1="28" y1="170" x2="392" y2="170" stroke="currentColor" stroke-opacity="0.12" stroke-width="1" />
+                <line x1="210" y1="24" x2="210" y2="316" stroke="currentColor" stroke-opacity="0.12" stroke-width="1" />
+                <!-- Monogram First A -->
+                <path d="M104 232 L152 108 L174 108 L206 188" fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="square" stroke-linejoin="miter" />
+                <line x1="122" y1="192" x2="180" y2="192" stroke="currentColor" stroke-width="10" stroke-linecap="square" />
+                <!-- Monogram Second A -->
+                <path d="M204 232 L252 108 L274 108 L316 232" fill="none" stroke="var(--accent)" stroke-width="12" stroke-linecap="square" stroke-linejoin="miter" />
+                <line x1="226" y1="192" x2="294" y2="192" stroke="var(--accent)" stroke-width="10" stroke-linecap="square" />
+                <!-- Corner Registration Marks -->
+                <path d="M18 34 V18 H34 M386 18 H402 V34 M18 306 V322 H34 M386 322 H402 V306" fill="none" stroke="currentColor" stroke-opacity="0.35" stroke-width="1.5" />
+                <circle cx="332" cy="108" r="6" fill="var(--accent)" />
+              </svg>
+            </div>
+            <div class="hero-frame-footer">
+              <div class="hero-spec-item">
+                <span class="hero-spec-label">Academic Track</span>
+                <span class="hero-spec-value">B.Tech CSE · Third Year</span>
+              </div>
+              <div class="hero-spec-item">
+                <span class="hero-spec-label">Core Focus</span>
+                <span class="hero-spec-value">Frontend &amp; Software Eng.</span>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 01 · About Me Section -->
+    <section id="about" class="section section--alt" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <span class="section-index">01 / About</span>
+          <div class="section-heading-group">
+            <h2 id="about-heading" class="section-title">Engineering with clarity and craft.</h2>
+            <p class="section-subtitle">
+              A Computer Science Engineering student focused on responsive web interfaces and solid CS fundamentals.
+            </p>
+          </div>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-prose" data-reveal>
+            <p class="about-lead">
+              I am a third-year Computer Science and Engineering student at Galgotias University with a strong interest in frontend development and software engineering.
+            </p>
+            <p class="about-body">
+              I enjoy transforming ideas into responsive, user-friendly web applications while continuously improving my programming, data structures, and problem-solving skills.
+            </p>
+            <p class="about-body">
+              Through academic learning, internships, and personal projects, I am building a strong foundation in modern web technologies and computer science fundamentals. I am currently seeking internship opportunities where I can contribute, learn, and grow as a developer.
+            </p>
+          </div>
+
+          <aside class="facts-panel" data-reveal aria-label="Authentic profile summary">
+            <div class="facts-panel-header">Profile Snapshot</div>
+            <dl class="facts-list">
+              <div class="fact-row">
+                <dt class="fact-label">Degree</dt>
+                <dd class="fact-value">B.Tech CSE</dd>
+              </div>
+              <div class="fact-row">
+                <dt class="fact-label">University</dt>
+                <dd class="fact-value">Galgotias University</dd>
+              </div>
+              <div class="fact-row">
+                <dt class="fact-label">Standing</dt>
+                <dd class="fact-value">Third-year student</dd>
+              </div>
+              <div class="fact-row">
+                <dt class="fact-label">Problem Solving</dt>
+                <dd class="fact-value">200+ LeetCode problems solved</dd>
+              </div>
+              <div class="fact-row">
+                <dt class="fact-label">Selected Work</dt>
+                <dd class="fact-value">4 featured projects</dd>
+              </div>
+              <div class="fact-row">
+                <dt class="fact-label">Availability</dt>
+                <dd class="fact-value">Open to internship opportunities</dd>
+              </div>
+            </dl>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 · Technical Skills Section -->
+    <section id="skills" class="section" aria-labelledby="skills-heading">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <span class="section-index">02 / Skills</span>
+          <div class="section-heading-group">
+            <h2 id="skills-heading" class="section-title">Technical Toolkit</h2>
+            <p class="section-subtitle">
+              Core web standards, programming languages, computer science theory, and daily development tooling.
+            </p>
+          </div>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-group" data-reveal>
+            <div class="skill-group-header">
+              <h3 class="skill-group-title">Frontend Development</h3>
+              <span class="skill-group-index">01</span>
+            </div>
+            <ul class="skill-tags">
+              <li class="skill-tag">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 3h16l-1.5 16L12 21l-6.5-2L4 3Z" /><path d="M8 8h8l-.5 5-3.5 1-3.5-1" /></svg>
+                HTML5
+              </li>
+              <li class="skill-tag">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 3h16l-1.5 16L12 21l-6.5-2L4 3Z" /><path d="M8 9h8M8.5 13h7" /></svg>
+                CSS3
+              </li>
+              <li class="skill-tag">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2" /><path d="M10 15v-4M14 15c0 1.2 2.5 1.2 2.5 0s-2.5-1.2-2.5-2.5 2.5-1.3 2.5 0" /></svg>
+                JavaScript
+              </li>
+              <li class="skill-tag">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="14" height="10" rx="2" /><rect x="14" y="10" width="8" height="10" rx="2" /></svg>
+                Responsive Web Design
+              </li>
+              <li class="skill-tag">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01" /></svg>
+                DOM Manipulation
+              </li>
+            </ul>
+          </article>
+
+          <article class="skill-group" data-reveal>
+            <div class="skill-group-header">
+              <h3 class="skill-group-title">Programming Languages</h3>
+              <span class="skill-group-index">02</span>
+            </div>
+            <ul class="skill-tags">
+              <li class="skill-tag">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M17 8h1a4 4 0 1 1 0 8h-1" /><path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z" /><path d="M6 2v3M10 2v3M14 2v3" /></svg>
+                Java
+              </li>
+              <li class="skill-tag">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M16 7a6 6 0 1 0 0 10" /><circle cx="12" cy="12" r="9" /></svg>
+                C — Basic
+              </li>
+              <li class="skill-tag">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3c-3 0-4 1.3-4 3.5V9h6v1H6.5C4.5 10 3 11.4 3 14s1.5 4 3.5 4H8v-2.5c0-2 1.5-3.5 3.5-3.5h5c1.5 0 2.5-1 2.5-2.5V6.5C19 4.3 17.5 3 12 3Z" /></svg>
+                Python — Basic
+              </li>
+            </ul>
+          </article>
+
+          <article class="skill-group" data-reveal>
+            <div class="skill-group-header">
+              <h3 class="skill-group-title">Computer Science Fundamentals</h3>
+              <span class="skill-group-index">03</span>
+            </div>
+            <ul class="skill-tags">
+              <li class="skill-tag">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="5" r="2.5" /><circle cx="6" cy="18" r="2.5" /><circle cx="18" cy="18" r="2.5" /><path d="M10.8 7.2 7.2 15.8M13.2 7.2l3.6 8.6" /></svg>
+                Data Structures and Algorithms
+              </li>
+              <li class="skill-tag">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="8" height="8" rx="1.5" /><rect x="13" y="13" width="8" height="8" rx="1.5" /><path d="M11 7h6v6" /></svg>
+                Object-Oriented Programming
+              </li>
+              <li class="skill-tag">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><ellipse cx="12" cy="5" rx="8" ry="3" /><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3" /></svg>
+                Database Management Systems
+              </li>
+              <li class="skill-tag">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2" /><rect x="9" y="9" width="6" height="6" /></svg>
+                Operating Systems
+              </li>
+              <li class="skill-tag">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="5" cy="12" r="2.5" /><circle cx="19" cy="6" r="2.5" /><circle cx="19" cy="18" r="2.5" /><path d="M7.3 11 16.7 7M7.3 13l9.4 4" /></svg>
+                Computer Networks
+              </li>
+            </ul>
+          </article>
+
+          <article class="skill-group" data-reveal>
+            <div class="skill-group-header">
+              <h3 class="skill-group-title">Development Tools</h3>
+              <span class="skill-group-index">04</span>
+            </div>
+            <ul class="skill-tags">
+              <li class="skill-tag">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="6" cy="6" r="2.5" /><circle cx="6" cy="18" r="2.5" /><circle cx="18" cy="9" r="2.5" /><path d="M6 8.5v7M8.5 6.5c4.5 0 7 1 9.5 2.5" /></svg>
+                Git
+              </li>
+              <li class="skill-tag">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4" /></svg>
+                GitHub
+              </li>
+              <li class="skill-tag">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m16 3 5 2.5v13L16 21 3 9l2.5-2L16 14.5V3Z" /></svg>
+                VS Code
+              </li>
+              <li class="skill-tag">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 4 3 19h18L12 4Z" /></svg>
+                Vercel
+              </li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 · Featured Projects Section (Exactly 4 Projects) -->
+    <section id="projects" class="section section--alt" aria-labelledby="projects-heading">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <span class="section-index">03 / Selected Work</span>
+          <div class="section-heading-group">
+            <h2 id="projects-heading" class="section-title">Featured Projects</h2>
+            <p class="section-subtitle">
+              Four curated web applications built with vanilla HTML5, CSS3, and JavaScript — inspect live builds, repositories, and case studies.
+            </p>
+          </div>
+        </div>
+
+        <div id="projects-container" class="projects-stack">
+          <noscript>
+            <p>Please enable JavaScript to view the interactive project cards and case studies, or browse the repositories directly on <a href="https://github.com/Armaan-1i">GitHub</a>.</p>
+          </noscript>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 · Coding & Problem-Solving Section -->
+    <section id="coding" class="section" aria-labelledby="coding-heading">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <span class="section-index">04 / Problem Solving</span>
+          <div class="section-heading-group">
+            <h2 id="coding-heading" class="section-title">Coding &amp; Algorithms</h2>
+            <p class="section-subtitle">
+              Consistent algorithmic practice in Java alongside core data structures and structured problem decomposition.
+            </p>
+          </div>
+        </div>
+
+        <div class="coding-grid">
+          <div class="coding-highlight-card" data-reveal>
+            <div>
+              <div class="coding-stat-value">200+</div>
+              <h3 class="coding-stat-label">LeetCode Problems Solved</h3>
+              <p class="coding-copy">
+                Practicing data structures, algorithmic thinking, and clean Java implementations to strengthen time-complexity reasoning and edge-case analysis.
+              </p>
+            </div>
+
+            <ul class="coding-pillars">
+              <li class="coding-pillar-item">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg>
+                Java programming &amp; object-oriented design
+              </li>
+              <li class="coding-pillar-item">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg>
+                Data structures &amp; algorithm implementation
+              </li>
+              <li class="coding-pillar-item">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg>
+                Logical problem-solving &amp; continuous coding practice
+              </li>
+            </ul>
+
+            <div>
+              <a
+                href="https://github.com/Armaan-1i/DSA"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn--secondary btn--sm magnetic-target"
+              >
+                Explore DSA Java Repository
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M7 17 17 7M7 7h10v10" />
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="coding-topics-card" data-reveal>
+            <h3 class="topics-title">Core Topics Practiced</h3>
+            <p class="topics-subtitle">
+              Foundational patterns applied across arrays, linked structures, trees, graphs, and dynamic programming.
+            </p>
+            <ul class="topics-grid">
+              <li class="topic-chip"><span class="topic-dot" aria-hidden="true"></span>Arrays</li>
+              <li class="topic-chip"><span class="topic-dot" aria-hidden="true"></span>Strings</li>
+              <li class="topic-chip"><span class="topic-dot" aria-hidden="true"></span>Linked Lists</li>
+              <li class="topic-chip"><span class="topic-dot" aria-hidden="true"></span>Stacks &amp; Queues</li>
+              <li class="topic-chip"><span class="topic-dot" aria-hidden="true"></span>Trees</li>
+              <li class="topic-chip"><span class="topic-dot" aria-hidden="true"></span>Graphs</li>
+              <li class="topic-chip"><span class="topic-dot" aria-hidden="true"></span>Recursion</li>
+              <li class="topic-chip"><span class="topic-dot" aria-hidden="true"></span>Backtracking</li>
+              <li class="topic-chip"><span class="topic-dot" aria-hidden="true"></span>Dynamic Programming</li>
+              <li class="topic-chip"><span class="topic-dot" aria-hidden="true"></span>Binary Search</li>
+              <li class="topic-chip"><span class="topic-dot" aria-hidden="true"></span>Hashing</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 · Education Section -->
+    <section id="education" class="section section--alt" aria-labelledby="education-heading">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <span class="section-index">05 / Education</span>
+          <div class="section-heading-group">
+            <h2 id="education-heading" class="section-title">Academic Foundation</h2>
+            <p class="section-subtitle">
+              Undergraduate engineering curriculum grounded in computer science fundamentals and software practice.
+            </p>
+          </div>
+        </div>
+
+        <div class="timeline" data-reveal>
+          <article class="timeline-item">
+            <div class="timeline-meta">
+              <span class="timeline-badge">Currently in Third Year</span>
+              <span class="timeline-institution">Galgotias University · India</span>
+            </div>
+            <h3 class="timeline-title">Bachelor of Technology (B.Tech) in Computer Science and Engineering</h3>
+            <p class="timeline-copy">
+              Pursuing undergraduate studies with focused coursework and hands-on projects bridging computer science theory and modern web application development.
+            </p>
+            <ul class="focus-pills" aria-label="Academic focus areas">
+              <li class="tech-pill">Programming</li>
+              <li class="tech-pill">Data Structures &amp; Algorithms</li>
+              <li class="tech-pill">Software Development</li>
+              <li class="tech-pill">Computer Science Fundamentals</li>
+              <li class="tech-pill">Problem-Solving</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 06 · Internship and Achievements Section -->
+    <section id="achievements" class="section" aria-labelledby="achievements-heading">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <span class="section-index">06 / Experience &amp; Milestones</span>
+          <div class="section-heading-group">
+            <h2 id="achievements-heading" class="section-title">Internships &amp; Achievements</h2>
+            <p class="section-subtitle">
+              Practical virtual internship learning and verified coding milestones presented accurately.
+            </p>
+          </div>
+        </div>
+
+        <div class="achievements-grid">
+          <article class="achievement-card" data-reveal>
+            <div>
+              <div class="achievement-header">
+                <span class="achievement-type">Virtual Internship</span>
+                <span class="tech-pill">Completed</span>
+              </div>
+              <h3 class="achievement-title">EduSkills Virtual Internship</h3>
+              <p class="achievement-copy">
+                Completed virtual internship training focused on building practical technical skills and structured engineering workflows alongside academic coursework.
+              </p>
+            </div>
+            <p class="achievement-note">
+              Certificate file not yet attached in assets/certificates/.
+            </p>
+          </article>
+
+          <article class="achievement-card" data-reveal>
+            <div>
+              <div class="achievement-header">
+                <span class="achievement-type">Frontend Internship</span>
+                <span class="tech-pill">In Progress</span>
+              </div>
+              <h3 class="achievement-title">CodeAlpha Frontend Development Internship</h3>
+              <p class="achievement-copy">
+                Currently completing assigned frontend engineering tasks building responsive interfaces with semantic HTML, CSS3, and vanilla JavaScript.
+              </p>
+              <ul class="achievement-list">
+                <li>Task 1 — Photo Gallery (LUMINA)</li>
+                <li>Task 2 — CALCORA Smart Calculator</li>
+                <li>Task 3 — Personal Developer Portfolio</li>
+              </ul>
+            </div>
+            <p class="achievement-note">
+              Status: Ongoing (Task 3 active; completion certificate pending task completion).
+            </p>
+          </article>
+
+          <article class="achievement-card" data-reveal>
+            <div>
+              <div class="achievement-header">
+                <span class="achievement-type">Coding Milestone</span>
+                <span class="tech-pill">Java · DSA</span>
+              </div>
+              <h3 class="achievement-title">200+ LeetCode Problems Solved</h3>
+              <p class="achievement-copy">
+                Ongoing algorithmic problem-solving across arrays, trees, graphs, recursion, and dynamic programming, documented through Java solutions on GitHub.
+              </p>
+            </div>
+            <a
+              href="https://github.com/Armaan-1i/DSA"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn--ghost btn--sm"
+            >
+              View DSA Solutions
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M7 17 17 7M7 7h10v10" />
+              </svg>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 07 · Resume Section -->
+    <section id="resume" class="section section--alt" aria-labelledby="resume-heading">
+      <div class="container">
+        <div class="resume-panel" data-reveal>
+          <div>
+            <span class="section-index">07 / Curriculum Vitae</span>
+            <h2 id="resume-heading" class="section-title" style="margin-top: 0.5rem;">Resume &amp; Career Objective</h2>
+            <p class="resume-objective">
+              Seeking frontend development and software engineering internship opportunities where I can apply semantic web engineering, clean JavaScript architecture, and strong data-structures fundamentals to ship reliable user experiences.
+            </p>
+            <p id="resume-status-note" class="resume-status-note" role="status">
+              Checking resume document status at assets/resume.pdf...
+            </p>
+          </div>
+
+          <div class="resume-actions">
+            <a id="resume-view-btn" class="btn btn--primary" aria-disabled="true">
+              View Resume
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z" />
+                <circle cx="12" cy="12" r="3" />
+              </svg>
+            </a>
+            <a id="resume-download-btn" class="btn btn--secondary" aria-disabled="true">
+              Download Resume
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3" />
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn--ghost">
+              Request Copy / Get in Touch
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 08 · Contact Section -->
+    <section id="contact" class="section" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <span class="section-index">08 / Contact</span>
+          <div class="section-heading-group">
+            <h2 class="section-title">Connect</h2>
+            <p class="section-subtitle">
+              Direct channels for internship inquiries, technical interviews, and collaborative web projects.
+            </p>
+          </div>
+        </div>
+
+        <div class="contact-grid">
+          <div data-reveal>
+            <h3 id="contact-heading" class="contact-headline">Let's build something meaningful.</h3>
+            <p class="contact-lead">
+              I am open to frontend development internships, collaborative projects, and opportunities to learn, contribute, and grow as a developer.
+            </p>
+
+            <div class="contact-channels">
+              <div class="contact-channel-card">
+                <div>
+                  <span class="contact-channel-label">Direct Email</span>
+                  <a href="mailto:mdarman92075@gmail.com" class="contact-channel-value">mdarman92075@gmail.com</a>
+                </div>
+                <button type="button" class="btn btn--secondary btn--sm" data-copy-email>
+                  Copy Email
+                </button>
+              </div>
+
+              <div class="contact-channel-card">
+                <div>
+                  <span class="contact-channel-label">GitHub</span>
+                  <a href="https://github.com/Armaan-1i" target="_blank" rel="noopener noreferrer" class="contact-channel-value">
+                    github.com/Armaan-1i
+                  </a>
+                </div>
+                <a href="https://github.com/Armaan-1i" target="_blank" rel="noopener noreferrer" class="btn btn--ghost btn--sm">
+                  Open
+                </a>
+              </div>
+
+              <div class="contact-channel-card">
+                <div>
+                  <span class="contact-channel-label">LinkedIn</span>
+                  <a href="https://www.linkedin.com/in/arman-alam-bb4a67381/" target="_blank" rel="noopener noreferrer" class="contact-channel-value">
+                    linkedin.com/in/arman-alam-bb4a67381
+                  </a>
+                </div>
+                <a href="https://www.linkedin.com/in/arman-alam-bb4a67381/" target="_blank" rel="noopener noreferrer" class="btn btn--ghost btn--sm">
+                  Open
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <form id="contact-form" class="contact-form" novalidate data-reveal aria-label="Contact Arman Alam">
+            <div class="form-row-2">
+              <div class="form-field">
+                <label for="contact-name" class="form-label">Full Name</label>
+                <input
+                  id="contact-name"
+                  name="name"
+                  type="text"
+                  class="form-input"
+                  autocomplete="name"
+                  placeholder="Your full name"
+                  aria-describedby="error-name"
+                  required
+                />
+                <span id="error-name" class="form-error" role="alert"></span>
+              </div>
+
+              <div class="form-field">
+                <label for="contact-email" class="form-label">Email Address</label>
+                <input
+                  id="contact-email"
+                  name="email"
+                  type="email"
+                  class="form-input"
+                  autocomplete="email"
+                  placeholder="you@example.com"
+                  aria-describedby="error-email"
+                  required
+                />
+                <span id="error-email" class="form-error" role="alert"></span>
+              </div>
+            </div>
+
+            <div class="form-field">
+              <label for="contact-subject" class="form-label">Subject</label>
+              <input
+                id="contact-subject"
+                name="subject"
+                type="text"
+                class="form-input"
+                placeholder="Frontend Internship / Project Collaboration"
+                aria-describedby="error-subject"
+                required
+              />
+              <span id="error-subject" class="form-error" role="alert"></span>
+            </div>
+
+            <div class="form-field">
+              <label for="contact-message" class="form-label">Message</label>
+              <textarea
+                id="contact-message"
+                name="message"
+                class="form-input form-textarea"
+                placeholder="Share details about the role, project, or opportunity..."
+                aria-describedby="error-message"
+                required
+              ></textarea>
+              <span id="error-message" class="form-error" role="alert"></span>
+            </div>
+
+            <div id="form-feedback" class="form-feedback" role="status" aria-live="polite" hidden></div>
+
+            <button type="submit" class="btn btn--primary magnetic-target">
+              Send Message
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M22 2 11 13M22 2l-7 20-4-9-9-4 20-7Z" />
+              </svg>
+            </button>
+
+            <p class="form-fallback-note">
+              Static site note: submitting validates your message and opens a pre-addressed email draft in your mail client via mailto:.
+            </p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Minimal Premium Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-identity">
+          <svg class="brand-monogram" viewBox="0 0 120 56" width="48" height="24" aria-hidden="true">
+            <rect x="1" y="1" width="118" height="54" rx="10" fill="none" stroke="currentColor" stroke-opacity="0.22" stroke-width="1.5" />
+            <path d="M20 43 L34 13 L40 13 L48 31" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="square" />
+            <line x1="24.5" y1="33" x2="41" y2="33" stroke="currentColor" stroke-width="3.5" stroke-linecap="square" />
+            <path d="M47 43 L61 13 L67 13 L79 43" fill="none" stroke="var(--accent)" stroke-width="4" stroke-linecap="square" />
+            <line x1="53" y1="33" x2="72.5" y2="33" stroke="var(--accent)" stroke-width="3.5" stroke-linecap="square" />
+            <circle cx="96" cy="28" r="4.5" fill="var(--accent)" />
+          </svg>
+          <div>
+            <div class="footer-title">Arman Alam</div>
+            <div class="footer-subtitle">Computer Science Engineering Student</div>
+          </div>
+        </div>
+
+        <div class="footer-meta">
+          <div class="footer-links">
+            <a href="https://github.com/Armaan-1i" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a href="https://www.linkedin.com/in/arman-alam-bb4a67381/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <a href="mailto:mdarman92075@gmail.com">Email</a>
+          </div>
+          <button id="back-to-top" type="button" class="btn btn--secondary btn--sm">
+            Back to top
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M12 19V5M5 12l7-7 7 7" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; <span id="current-year">2026</span> Arman Alam. All rights reserved.</span>
+        <span>Designed with intention. Built with code.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Accessible Case Study Modal -->
+  <div
+    id="project-modal"
+    class="modal-backdrop"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modal-title"
+    aria-hidden="true"
+  >
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <span id="modal-eyebrow" class="modal-eyebrow"></span>
+          <h2 id="modal-title" class="modal-title"></h2>
+        </div>
+        <button id="modal-close" type="button" class="icon-btn" aria-label="Close case study">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M18 6 6 18M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+      <div id="modal-body" class="modal-body"></div>
+      <div id="modal-footer" class="modal-footer"></div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <!-- Deferred Application Scripts -->
+  <script defer src="js/theme.js"></script>
+  <script defer src="js/project-data.js"></script>
+  <script defer src="js/projects.js"></script>
+  <script defer src="js/animations.js"></script>
+  <script defer src="js/main.js"></script>
+</body>
+</html>
